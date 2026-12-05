@@ -56,19 +56,74 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // Contact form: creates an email in the visitor's email app.
-  contactForm.addEventListener("submit", event => {
+  
+const contactForm = document.getElementById("contact-form");
+const formStatus = document.getElementById("form-status");
+
+contactForm.addEventListener("submit", async function (event) {
     event.preventDefault();
-    if (!contactForm.reportValidity()) return;
-    const data = new FormData(contactForm);
-    const name = String(data.get("name")).trim();
-    const email = String(data.get("email")).trim();
-    const subject = String(data.get("subject")).trim();
-    const message = String(data.get("message")).trim();
-    const body = `Name: ${name}\nReply email: ${email}\n\n${message}`;
-    const mailto = `mailto:zedantom256@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    formStatus.textContent = "Opening your email app. Review the message there and press Send.";
-    window.location.href = mailto;
-  });
+
+    const submitButton = contactForm.querySelector(
+        'button[type="submit"]'
+    );
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const subject = document.getElementById("subject").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    if (!name || !email || !subject || !message) {
+        formStatus.textContent = "Please fill in all fields.";
+        return;
+    }
+
+    submitButton.disabled = true;
+    submitButton.textContent = "Sending...";
+    formStatus.textContent = "Sending your message...";
+
+    try {
+        const response = await fetch(
+            "https://formsubmit.co/ajax/zedantom256@gmail.com",
+            {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                    "Accept": "application/json"
+                },
+                body: JSON.stringify({
+                    name: name,
+                    email: email,
+                    _replyto: email,
+                    _subject: "Portfolio message: " + subject,
+                    subject: subject,
+                    message: message
+                })
+            }
+        );
+
+        const data = await response.json();
+
+        if (String(data.success) !== "true") {
+            throw new Error(data.message || "Message could not be sent.");
+        }
+
+        formStatus.textContent =
+            "Message sent successfully! Thank you for contacting me.";
+
+        contactForm.reset();
+
+    } catch (error) {
+        formStatus.textContent =
+            "Sorry, your message could not be sent. Please try again.";
+
+        console.error("Contact form error:", error);
+
+    } finally {
+        submitButton.disabled = false;
+        submitButton.textContent = "Send Message";
+    }
+});
+  
 
   // Download a profile document using the details shown on this website.
   $("#download-cv").addEventListener("click", () => {
