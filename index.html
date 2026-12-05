@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zedanto's personal portfolio — web development, skills, projects and contact information.">
+  <meta name="theme-color" content="#0f172a">
+  <title>Zedanto | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="lava.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home" aria-label="Zedanto home">Zedanto<span>.</span></a>
+    <nav class="navbar" id="navbar" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#education">Education</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle theme">☀️</button>
+      <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navbar">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="home section" id="home">
+      <div class="home-content">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hello, I'm <span>Zedanto</span></h1>
+        <h2>I'm a <span id="typing-text">Web Developer</span><span class="typing-cursor" aria-hidden="true">|</span></h2>
+        <p class="home-description">I’m a student learning how to build useful, accessible and engaging websites. This is where I share what I’m learning and the projects I create along the way.</p>
+        <div class="home-buttons">
+          <a class="btn" href="#projects">Explore my work</a>
+          <button class="btn btn-outline" id="download-cv" type="button">Download my profile</button>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="mailto:zedantom256@gmail.com">Email me ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Zedanto initials avatar">
+        <div class="avatar">Z<span>.</span></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <span class="floating-tag">Learning by building</span>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-heading"><p class="eyebrow">GET TO KNOW ME</p><h2>About <span>Me</span></h2></div>
+      <div class="about-content">
+        <div class="about-art"><div class="about-monogram">Z<span>.</span></div><p>Curious mind. Builder in progress.</p></div>
+        <div class="about-text">
+          <h3>I'm Zedanto</h3>
+          <h4>Student · Beginner Web Developer</h4>
+          <p>I’m interested in technology and web development. I started learning HTML, CSS and JavaScript because I enjoy understanding how websites work and how they are built.</p>
+          <p>My goal is to keep improving my programming skills and create useful digital projects.</p>
+          <div class="personal-details">
+            <p><strong>Location</strong><span>Nairobi, Kenya</span></p>
+            <p><strong>Focus</strong><span>Web development</span></p>
+            <p><strong>Current level</strong><span>Learning and building</span></p>
+            <p><strong>Email</strong><a href="mailto:zedantom256@gmail.com">zedantom256@gmail.com</a></p>
+          </div>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading"><p class="eyebrow">WHAT I'M LEARNING</p><h2>My <span>Skills</span></h2></div>
+      <div class="skills-container">
+        <article class="skill-card"><div class="skill-top"><h3>HTML5</h3><span>Learning</span></div><p>Building the structure and content of web pages.</p><div class="skill-bar"><span style="width:70%"></span></div></article>
+        <article class="skill-card"><div class="skill-top"><h3>CSS3</h3><span>Learning</span></div><p>Styling pages with layouts, colors and responsive design.</p><div class="skill-bar"><span style="width:50%"></span></div></article>
+        <article class="skill-card"><div class="skill-top"><h3>JavaScript</h3><span>Learning</span></div><p>Adding interactions and useful behaviour to websites.</p><div class="skill-bar"><span style="width:30%"></span></div></article>
+        <article class="skill-card"><div class="skill-top"><h3>Communication</h3><span>Developing</span></div><p>Practising how to explain ideas and work with others.</p><div class="skill-bar"><span style="width:65%"></span></div></article>
+      </div>
+      <p class="small-note">Skill bars are personal progress estimates, not formal test scores.</p>
+    </section>
+
+    <section class="education section" id="education">
+      <div class="section-heading"><p class="eyebrow">MY LEARNING JOURNEY</p><h2>My <span>Education</span></h2></div>
+      <div class="education-container">
+        <article class="education-card"><span class="education-year">2018</span><h3>Primary Education</h3><h4>Ndururuno Primary School</h4><p>Completed primary education and developed an academic foundation.</p></article>
+        <article class="education-card"><span class="education-year">2022</span><h3>Secondary Education</h3><h4>Chania High School</h4><p>Continued academic learning and developed problem-solving skills.</p></article>
+        <article class="education-card"><span class="education-year">2026</span><h3>Computer Studies</h3><h4>Independent learning</h4><p>Currently developing computer and web development skills.</p></article>
+      </div>
+      <p class="small-note">Please check these dates and institution names before publishing.</p>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading"><p class="eyebrow">THINGS I'M BUILDING</p><h2>My <span>Projects</span></h2></div>
+      <div class="projects-container">
+        <article class="project-card"><div class="project-number">01</div><h3>Personal Portfolio</h3><p>This responsive website introduces me, shares my skills and provides a way to contact me.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><span class="project-status">This website</span></article>
+        <article class="project-card"><div class="project-number">02</div><h3>Student Registration Form</h3><p>A practice project for collecting and validating student information in a web form.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>Forms</span></div><span class="project-status">Practice project</span></article>
+        <article class="project-card"><div class="project-number">03</div><h3>Restaurant Website</h3><p>A practice concept for displaying a menu, prices and restaurant contact information.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><span class="project-status">Practice project</span></article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-heading"><p class="eyebrow">LET'S TALK</p><h2>Contact <span>Me</span></h2></div>
+      <div class="contact-container">
+        <div class="contact-info"><h3>Have a question or idea?</h3><p>Use the form to prepare an email, or contact me directly.</p>
+          <div class="contact-detail"><strong>Email</strong><a href="mailto:zedantom256@gmail.com">zedantom256@gmail.com</a></div>
+          <div class="contact-detail"><strong>Location</strong><p>Nairobi, Kenya</p></div>
+          <p class="small-note">The form opens your device's email app. It does not send or store messages on this website.</p>
+        </div>
+        <form id="contact-form">
+          <label for="name">Your name</label><input type="text" id="name" name="name" autocomplete="name" placeholder="Enter your name" required>
+          <label for="email">Your email</label><input type="email" id="email" name="email" autocomplete="email" placeholder="Enter your email" required>
+          <label for="subject">Subject</label><input type="text" id="subject" name="subject" placeholder="What is this about?" required>
+          <label for="message">Message</label><textarea id="message" name="message" rows="6" placeholder="Write your message..." required></textarea>
+          <button class="btn" type="submit">Continue to email app</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo" href="#home">Zedanto<span>.</span></a>
+    <p>Learning, creating and improving one project at a time.</p>
+    <div class="footer-links"><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+    <p class="copyright">© <span id="current-year"></span> Zedanto. All rights reserved.</p>
+  </footer>
+  <button id="back-to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
